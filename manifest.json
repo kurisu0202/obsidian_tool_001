@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-tool-001",
+  "name": "Obsidian Tool 001",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Custom Obsidian plugin.",
+  "author": "kurisu0202",
+  "isDesktopOnly": false
+}
